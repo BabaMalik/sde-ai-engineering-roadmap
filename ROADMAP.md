@@ -8,6 +8,7 @@ Start with software engineering fundamentals, then build applied AI skills and p
 
 ## Start here
 
+- [All coding and SQL assignments](PRACTICE.md)
 - [Week 01 — Financial calculator](weeks/week-01.md)
 - [Weekly study guide and practice rules](docs/STUDY_GUIDE.md)
 - [Progress tracker](PROGRESS.md)

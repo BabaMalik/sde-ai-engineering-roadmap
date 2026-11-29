@@ -37,7 +37,7 @@ Split Weeks 24 and 32 across the weekend as needed. Count each mock as one weekl
 
 ## System design practice
 
-Use the following default sequence and revise it if the original weekly plans already assign equivalent design work. For each design, save a one-page write-up and diagram covering requirements, workload assumptions, interfaces and data flow, one failure mode and recovery behavior, security, and a tradeoff. Reuse a project design where it fits.
+Use the following sequence alongside the weekly plans. For each design, save a one-page write-up and diagram covering requirements, workload assumptions, interfaces and data flow, one failure mode and recovery behavior, security, and a tradeoff. Reuse a project design where it fits.
 
 | Week | Design |
 |---|---|

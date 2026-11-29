@@ -4,8 +4,6 @@ Eight-month hands-on curriculum, organized into 32 weekly mini-projects across t
 
 **[Open the roadmap →](ROADMAP.md)**
 
-This review copy includes the roadmap and supporting guides. Weekly links require the original weeks/ folder.
-
-[Start Week 01](weeks/week-01.md) · [Track progress](PROGRESS.md) · [Study guide](docs/STUDY_GUIDE.md)
+[Coding and SQL practice](PRACTICE.md) · [Start Week 01](weeks/week-01.md) · [Track progress](PROGRESS.md) · [Study guide](docs/STUDY_GUIDE.md)
 
 No completion is implied by curriculum files. All project results and contributions will be recorded truthfully.
