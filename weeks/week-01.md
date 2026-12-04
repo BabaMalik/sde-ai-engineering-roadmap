@@ -53,4 +53,10 @@ Submit source, a clean-start command, and test output. Record one design choice 
 
 ## Practice log
 
-- **December 4, 2026.** Worked on one coding question and practiced SQL. Exercise names, completion status, and learning takeaways are pending.
+- **December 4, 2026.** Attempted Two Sum with brute force and got an incorrect result. Used AI to explain the solution and understood the reasoning. Completed with assistance. Independent retry pending. Practiced SQL, with exercise names and outcomes pending.
+
+### Two Sum daily review
+
+For the next seven study days, spend five minutes recalling the rule before opening notes. For each number, subtract it from the target to get the number you need. Check whether you already saw that number, then store the current number and its index if you did not find a pair. Checking first prevents reusing the current index.
+
+Trace a different example each day. Every few days, write the solution from a blank file and test `[3, 3]` with target `6`. Check off Two Sum when you can solve it and explain the check-before-store rule unaided.
