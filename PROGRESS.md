@@ -7,7 +7,7 @@ All 32 weeks are initially unverified / not started. Record actual evidence only
 
 | Week | Planned h | Actual h | Deliverable / evidence | Tests | DSA / SQL | Mock score | Status | Blocker / next action |
 |---|---:|---:|---|---|---|---|---|---|
-| [Week 01](weeks/week-01.md) | 20 | — | — | — | — | — | Not started | — |
+| [Week 01](weeks/week-01.md) | 20 | — | [Practice notes](weeks/week-01.md#practice-log) | — | 1 coding question worked on / SQL practiced | — | In progress | Record exercise names, outcomes, and takeaways |
 | [Week 02](weeks/week-02.md) | 20 | — | — | — | — | — | Not started | — |
 | [Week 03](weeks/week-03.md) | 20 | — | — | — | — | — | Not started | — |
 | [Week 04](weeks/week-04.md) | 20 | — | — | — | — | — | Not started | — |

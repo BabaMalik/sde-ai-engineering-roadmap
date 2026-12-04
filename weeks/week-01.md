@@ -50,3 +50,7 @@ Submit source, a clean-start command, and test output. Record one design choice 
 - Discuss this project prompt. When does a hash map improve on a nested loop, and why use Decimal for money?
 - Use the 45–60 minute format in the [study guide](../docs/STUDY_GUIDE.md). Score the session with the [interview rubric](../docs/INTERVIEW_PREP.md).
 - Update [PROGRESS.md](../PROGRESS.md) with attempts, test evidence, interview score, and one next action.
+
+## Practice log
+
+- **December 4, 2026.** Worked on one coding question and practiced SQL. Exercise names, completion status, and learning takeaways are pending.
